@@ -65,9 +65,7 @@ A regression tree predicts a continuous value by splitting the feature space int
 
 Node impurity is measured with population variance:
 
-$$
-\operatorname{Var}(y)=\frac{1}{n}\sum_{i=1}^{n}(y_i-\bar y)^2
-$$
+$$\mathrm{Var}(y) = \frac{1}{n} \sum_{i=1}^{n} (y_i - \bar{y})^2$$
 
 Lower variance means that the target values in a node are more similar.
 
